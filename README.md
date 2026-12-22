@@ -1,4 +1,6 @@
-﻿# Universal Law of Dissipation-Induced Reentrant Flutter Instability and Invariant Spatial Nodal Locking (Lean 4)
+﻿[![DOI](https://zenodo.org)](https://doi.org)
+
+# Universal Law of Dissipation-Induced Reentrant Flutter Instability and Invariant Spatial Nodal Locking (Lean 4)
 
 **Author:** Moïse Daniel  
 **Proof Assistant:** Lean 4 (`lean-4.36` / Mathlib) — **`0 sorry`**, standard axioms only (`[propext, Classical.choice, Quot.sound]`)
@@ -47,3 +49,4 @@ For any weakly damped oscillatory system `P(λ; κ, ν) = λ² I + (δ I + ν G)
 
 ## Axiom Audit
 Every theorem across all 16 standalone Lean 4 modules is verified via `#print axioms` (`[propext, Classical.choice, Quot.sound]`, `0 sorryAx`).
+
